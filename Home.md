@@ -20,17 +20,19 @@ Hier heb ik dezelfde post tips gebruikt, maar nu geplakt op een uitgetekende tij
 
 Hier ben ik begonnen met het uitwerken van 3 ideeen. Deze schetsen moeten mijn progressie en doelen voorstellen, verbonden in een metafoor.
 
-Mijn eerste schets,
+Mijn eerste schets, gaat over een route die ik afloop. Tijdens het belopen van de route kom ik tegen obstakels aan en leer ik nieuwe dingen. 
 
 ![Foto 17-01-2023 13 32 22](https://user-images.githubusercontent.com/112861069/213412712-5032a75f-5c29-4714-aeb3-00e8475300b7.jpg)
 
-Mijn tweede schets,
+Mijn tweede schets, is mijn progressie over de eerste 4 sprints dit jaar uitgetekend in meerdere staafdiagrammen.  
 
 ![Foto 17-01-2023 12 59 58](https://user-images.githubusercontent.com/112861069/213412725-db23391b-0382-4b2e-97e6-93fbddafe7f5.jpg)
 
-Mijn derde schets,
+Mijn derde schets, hier loop ik op de weg. Langs de weg staan verkeersborden waar, valkuilen en doelen op staan. 
 
 ![Foto 17-01-2023 12 46 44](https://user-images.githubusercontent.com/112861069/213412745-22328b25-f7cb-401d-881e-2cdafdc79735.jpg)
 
 ## Uitgewerkte praatplaat 
+Uiteindelijk heb ik voor de schets met de staafdiagrammen gekozen. Ik denk dat ik hier het mooist mijn progressie uit kon tekenen, daarnaast was er genoeg ruimte om de valkuilen te noteren en mijn doelen aan te geven. 
+
 ![Foto 19-01-2023 10 49 54](https://user-images.githubusercontent.com/112861069/213412819-0c7c5fbb-0ee6-48f8-9bfd-eefc5293d131.jpg)
