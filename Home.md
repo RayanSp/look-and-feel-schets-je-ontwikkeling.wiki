@@ -1,0 +1,23 @@
+# look-and-feel-schets-je-ontwikkeling wiki!
+
+## Praatplaat 
+
+![Foto 17-01-2023 11 23 28](https://user-images.githubusercontent.com/112861069/213412670-71f59ce2-3105-40d4-911b-94c12b85c623.jpg)
+
+
+## Tijdlijn
+
+![Foto 17-01-2023 11 53 49](https://user-images.githubusercontent.com/112861069/213412681-9a2869c8-205e-4f04-9bfc-f70240035e78.jpg)
+
+
+## Schetsen
+### 3 ideeën uitgewerkt voor de eindopdracht 
+
+![Foto 17-01-2023 13 32 22](https://user-images.githubusercontent.com/112861069/213412712-5032a75f-5c29-4714-aeb3-00e8475300b7.jpg)
+
+![Foto 17-01-2023 12 59 58](https://user-images.githubusercontent.com/112861069/213412725-db23391b-0382-4b2e-97e6-93fbddafe7f5.jpg)
+
+![Foto 17-01-2023 12 46 44](https://user-images.githubusercontent.com/112861069/213412745-22328b25-f7cb-401d-881e-2cdafdc79735.jpg)
+
+## Uitgewerkte praatplaat 
+![Foto 19-01-2023 10 49 54](https://user-images.githubusercontent.com/112861069/213412819-0c7c5fbb-0ee6-48f8-9bfd-eefc5293d131.jpg)
